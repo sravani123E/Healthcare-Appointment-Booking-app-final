@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. Alice Smith",
+    "specialization": "Cardiologist",
+    "profileImage": "https://randomuser.me/api/portraits/women/44.jpg",
+    "available": true,
+    "bio": "Experienced cardiologist with 10+ years in patient care."
+  },
+  {
+    "id": 2,
+    "name": "Dr. Bob Johnson",
+    "specialization": "Dermatologist",
+    "profileImage": "https://randomuser.me/api/portraits/men/32.jpg",
+    "available": false,
+    "bio": "Specialist in skin care and dermatological treatments."
+  },
+  {
+    "id": 3,
+    "name": "Dr. Carol Lee",
+    "specialization": "Pediatrician",
+    "profileImage": "https://randomuser.me/api/portraits/women/65.jpg",
+    "available": true,
+    "bio": "Caring pediatrician focused on children's health."
+  }
+]
